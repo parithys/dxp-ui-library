@@ -4,6 +4,9 @@ All notable changes to `@vfq/dxp-ui` are recorded here. The format follows [Keep
 
 ## [Unreleased]
 
+### Added
+- `THUMBS_UP` icon (actions), for an Interested / like control, and `QR_CODE` (objects), for a QR scan control.
+
 ## [0.2.0] - 2026-11-26
 
 ### Added
